@@ -90,32 +90,32 @@ Me atraen el desarrollo backend, el IoT, la ciberseguridad y el diseño visual. 
 </div>
 
 <div align="center">
-<a href="https://github.com/Nicolas-Moncada/pagina-web">
+<a href="https://github.com/Nicolas-Moncada/APP_DINERO">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/lab-card-1-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/lab-card-1-light.svg" />
-  <img src="./assets/lab-card-1-dark.svg" width="430" alt="Cartucho de proyecto pagina-web (PHP): Proyecto pagina web" />
+  <img src="./assets/lab-card-1-dark.svg" width="430" alt="Cartucho de proyecto APP_DINERO (Python): Proyecto público en desarrollo" />
+</picture>
+</a>
+<a href="https://github.com/Nicolas-Moncada/pagina-web">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/lab-card-2-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/lab-card-2-light.svg" />
+  <img src="./assets/lab-card-2-dark.svg" width="430" alt="Cartucho de proyecto pagina-web (PHP): Proyecto pagina web" />
 </picture>
 </a>
 <a href="https://github.com/Nicolas-Moncada/Bot">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/lab-card-2-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/lab-card-2-light.svg" />
-  <img src="./assets/lab-card-2-dark.svg" width="430" alt="Cartucho de proyecto Bot (Python): Proyecto público en desarrollo" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/lab-card-3-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/lab-card-3-light.svg" />
+  <img src="./assets/lab-card-3-dark.svg" width="430" alt="Cartucho de proyecto Bot (Python): Proyecto público en desarrollo" />
 </picture>
 </a>
 <a href="https://github.com/Nicolas-Moncada/avion">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/lab-card-3-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/lab-card-3-light.svg" />
-  <img src="./assets/lab-card-3-dark.svg" width="430" alt="Cartucho de proyecto avion (JavaScript): Proyecto público en desarrollo" />
-</picture>
-</a>
-<a href="https://github.com/Nicolas-Moncada?tab=repositories">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/lab-next-4-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/lab-next-4-light.svg" />
-  <img src="./assets/lab-next-4-dark.svg" width="430" alt="Próximo nivel en construcción — ver todos los repositorios" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/lab-card-4-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/lab-card-4-light.svg" />
+  <img src="./assets/lab-card-4-dark.svg" width="430" alt="Cartucho de proyecto avion (JavaScript): Proyecto público en desarrollo" />
 </picture>
 </a>
 </div>
@@ -125,6 +125,7 @@ Me atraen el desarrollo backend, el IoT, la ciberseguridad y el diseño visual. 
 
 | Proyecto | Lenguaje | Estrellas | Descripción |
 | :--- | :--- | :---: | :--- |
+| [APP_DINERO](https://github.com/Nicolas-Moncada/APP_DINERO) | Python | — | Repositorio público en desarrollo |
 | [pagina-web](https://github.com/Nicolas-Moncada/pagina-web) | PHP | — | Proyecto pagina web |
 | [Bot](https://github.com/Nicolas-Moncada/Bot) | Python | — | Repositorio público en desarrollo |
 | [avion](https://github.com/Nicolas-Moncada/avion) | JavaScript | — | Repositorio público en desarrollo |
@@ -145,7 +146,7 @@ Me atraen el desarrollo backend, el IoT, la ciberseguridad y el diseño visual. 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/contributions-light.svg" />
-  <img src="./assets/contributions-dark.svg" width="100%" alt="Mapa de calor pixel de contribuciones de Nicolas-Moncada: 83 contribuciones, 14 días activos, racha 0 y 4 repositorios públicos." />
+  <img src="./assets/contributions-dark.svg" width="100%" alt="Mapa de calor pixel de contribuciones de Nicolas-Moncada: 88 contribuciones, 14 días activos, racha 0 y 5 repositorios públicos." />
 </picture>
 </div>
 
@@ -153,11 +154,11 @@ Me atraen el desarrollo backend, el IoT, la ciberseguridad y el diseño visual. 
 <summary>Resumen de telemetría pública de GitHub</summary>
 
 - **Usuario:** `@Nicolas-Moncada`
-- **Contribuciones (año):** 83
+- **Contribuciones (año):** 88
 - **Racha actual:** 0 días (mejor racha: 3)
 - **Días activos:** 14
-- **Repositorios públicos:** 4
-- **Última sincronización:** `2026-12-02 13:40 UTC`
+- **Repositorios públicos:** 5
+- **Última sincronización:** `2026-12-03 17:56 UTC`
 
 </details>
 
@@ -187,10 +188,10 @@ Me atraen el desarrollo backend, el IoT, la ciberseguridad y el diseño visual. 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
-  <img src="./assets/footer-dark.svg" width="100%" alt="Insert Coin — Gracias por jugar · Sync 2026-12-02 13:40 UTC" />
+  <img src="./assets/footer-dark.svg" width="100%" alt="Insert Coin — Gracias por jugar · Sync 2026-12-03 17:56 UTC" />
 </picture>
 </div>
 
 <div align="center">
-  <sub><!-- LAST_ACTIVE_START -->⚡ <b>Profile Engine v2.0</b> · 83 contribuciones · 14 días activos · racha 0 · 4 repos públicos · sync 02 DEC 2026 · 08:40 COT<!-- LAST_ACTIVE_END --></sub>
+  <sub><!-- LAST_ACTIVE_START -->⚡ <b>Profile Engine v2.0</b> · 88 contribuciones · 14 días activos · racha 0 · 5 repos públicos · sync 03 DEC 2026 · 12:56 COT<!-- LAST_ACTIVE_END --></sub>
 </div>

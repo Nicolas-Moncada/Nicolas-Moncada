@@ -1,5 +1,17 @@
 [
   {
+    "name": "APP_DINERO",
+    "description": "",
+    "language": "Python",
+    "stars": 0,
+    "forks": 0,
+    "fork": false,
+    "pushed_at": "2026-11-25T18:29:25Z",
+    "updated_at": "2026-12-02T15:16:40Z",
+    "url": "https://github.com/Nicolas-Moncada/APP_DINERO",
+    "topics": []
+  },
+  {
     "name": "pagina-web",
     "description": "Proyecto pagina web",
     "language": "PHP",
