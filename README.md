@@ -158,7 +158,7 @@ Me atraen el desarrollo backend, el IoT, la ciberseguridad y el diseño visual. 
 - **Racha actual:** 0 días (mejor racha: 3)
 - **Días activos:** 14
 - **Repositorios públicos:** 5
-- **Última sincronización:** `2026-12-09 23:12 UTC`
+- **Última sincronización:** `2026-12-10 13:39 UTC`
 
 </details>
 
@@ -188,10 +188,10 @@ Me atraen el desarrollo backend, el IoT, la ciberseguridad y el diseño visual. 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
-  <img src="./assets/footer-dark.svg" width="100%" alt="Insert Coin — Gracias por jugar · Sync 2026-12-09 23:12 UTC" />
+  <img src="./assets/footer-dark.svg" width="100%" alt="Insert Coin — Gracias por jugar · Sync 2026-12-10 13:39 UTC" />
 </picture>
 </div>
 
 <div align="center">
-  <sub><!-- LAST_ACTIVE_START -->⚡ <b>Profile Engine v2.0</b> · 88 contribuciones · 14 días activos · racha 0 · 5 repos públicos · sync 09 DEC 2026 · 18:12 COT<!-- LAST_ACTIVE_END --></sub>
+  <sub><!-- LAST_ACTIVE_START -->⚡ <b>Profile Engine v2.0</b> · 88 contribuciones · 14 días activos · racha 0 · 5 repos públicos · sync 10 DEC 2026 · 08:39 COT<!-- LAST_ACTIVE_END --></sub>
 </div>
