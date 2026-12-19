@@ -2,8 +2,8 @@
   "status": "active",
   "engine": "profile-engine-v2",
   "timezone": "America/Bogota",
-  "last_sync_local": "18 DEC 2026 · 23:26 COT",
-  "last_sync_utc": "2026-12-19T04:26:06Z",
+  "last_sync_local": "19 DEC 2026 · 08:55 COT",
+  "last_sync_utc": "2026-12-19T13:55:09Z",
   "source": "graphql",
   "profile": {
     "login": "Nicolas-Moncada",
@@ -15,7 +15,7 @@
     "pull_requests": 0,
     "issues": 0,
     "public_repos": 5,
-    "days_on_github": 110,
+    "days_on_github": 111,
     "account_created": "2026-08-31"
   },
   "data_policy": "public GitHub data only; no invented metrics"
