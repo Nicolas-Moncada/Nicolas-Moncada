@@ -2,8 +2,8 @@
   "status": "active",
   "engine": "profile-engine-v2",
   "timezone": "America/Bogota",
-  "last_sync_local": "28 DEC 2026 · 00:19 COT",
-  "last_sync_utc": "2026-12-28T05:19:38Z",
+  "last_sync_local": "28 DEC 2026 · 13:43 COT",
+  "last_sync_utc": "2026-12-28T18:43:57Z",
   "source": "graphql",
   "profile": {
     "login": "Nicolas-Moncada",
